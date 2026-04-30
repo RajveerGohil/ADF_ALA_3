@@ -65,16 +65,10 @@ lib/
 ## 📸 Screenshots
 
 ### 🏠 Home Screen
-![Home](assets/images/home.png)
+<img width="960" height="511" alt="image" src="https://github.com/user-attachments/assets/a6168f36-beed-4b11-8d6c-6e4628c7e5cc" />
 
-### ➕ Add Note
-![Add Note](assets/images/add_note.png)
 
-### ✏️ Edit Note
-![Edit](assets/images/edit.png)
 
-### 🗑️ Delete Note
-![Delete](assets/images/delete.png)
 
 ## 🧪 Automated Screenshots
 
