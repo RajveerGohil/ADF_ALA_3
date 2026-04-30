@@ -1,8 +1,8 @@
-# Smart Student Notes 📱
+# Smart Student Notes 
 
 A modern, fast, and beautiful Flutter application designed for students to manage their academic notes locally. Built with performance and aesthetics in mind, using Hive for persistent storage.
 
-## 🎯 Features
+##  Features
 
 - **Full CRUD Operations**: Create, Read, Update, and Delete notes.
 - **Local Persistence**: Data remains safe on your device even after restarting the app.
@@ -12,16 +12,16 @@ A modern, fast, and beautiful Flutter application designed for students to manag
 - **Confirmation Dialogs**: Prevents accidental deletion of important notes.
 - **Splash Screen**: Professional entry point with branding.
 
-## 🎨 Design Palette
+##  Design Palette
 
 | Color | Hex Code | Usage |
 |-------|----------|-------|
-| Dark Gray | `#222831` | Background |
-| Charcoal | `#393E46` | Cards & AppBar |
-| Muted Tan | `#948979` | Primary Accents |
-| Beige | `#DFD0B8` | Text & Highlights |
+| Dark Gray | `#FFDCDC` | Background |
+| Charcoal | `#FFF2EB` | Cards & AppBar |
+| Muted Tan | `##FFE8CD` | Primary Accents |
+| Beige | `#FFD6BA` | Text & Highlights |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework**: [Flutter](https://flutter.dev)
 - **Database**: [Hive](https://pub.dev/packages/hive) (NoSQL)
@@ -29,7 +29,7 @@ A modern, fast, and beautiful Flutter application designed for students to manag
 - **Formatting**: `intl` for date formatting
 - **Icons**: Material Design Icons
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 lib/
@@ -40,7 +40,7 @@ lib/
  └── widgets/              # Reusable UI components (NoteCard, EmptyState)
 ```
 
-## 🚀 How to Run
+##  How to Run
 
 1. **Clone the repository**:
    ```bash
@@ -62,15 +62,23 @@ lib/
    flutter run
    ```
 
-## 📸 Screenshots
+##  Screenshots
 
-### 🏠 Home Screen
+###  Home Screen
 <img width="960" height="511" alt="image" src="https://github.com/user-attachments/assets/a6168f36-beed-4b11-8d6c-6e4628c7e5cc" />
 
+<img width="959" height="511" alt="image" src="https://github.com/user-attachments/assets/52470b03-0b44-45ab-bbc9-7e2be3d4a1f0" />
+
+<img width="960" height="511" alt="image" src="https://github.com/user-attachments/assets/d3c2e759-61dd-43c1-9e2e-c392533334da" />
+
+<img width="960" height="509" alt="image" src="https://github.com/user-attachments/assets/012d32c1-cff4-4208-967f-247b55216944" />
+
+##Video 
+Drive Link:- https://drive.google.com/drive/folders/1jM1XLcRlmYNk_Zl7NfP1eeOtXXDMJq5L?usp=sharing
 
 
 
-## 🧪 Automated Screenshots
+##  Automated Screenshots
 
 This project uses Flutter `integration_test` to automatically capture UI screenshots.
 
@@ -81,7 +89,6 @@ This project uses Flutter `integration_test` to automatically capture UI screens
    ```bash
    flutter drive --driver=test_driver/screenshot_driver.dart --target=integration_test/app_test.dart
    ```
-3. The screenshots will be automatically saved to the `assets/images/` folder.
 
 ---
-Developed with ❤️ for students.
+Developed with  for students.
